@@ -1,5 +1,4 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
-
 const name = readdirSync("/input")[0];
 const data = readFileSync("/input/" + name);
 for (let i = 0; i < data.length; i++) {
